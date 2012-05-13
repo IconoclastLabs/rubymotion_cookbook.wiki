@@ -17,4 +17,6 @@
 ### 2.7 - Presenting and Managing Views with UIViewController
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/7_managingviews)
 ### 2.8 - Implementing Navigation with UINavigationController
-[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/8_implementingnavigation)
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/8_implementingnavigation)
+### 2.9 - Manipulating a Navigation Controller’s Array of View Controllers
+[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/9_arrayofviewcontrollers)
