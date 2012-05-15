@@ -21,7 +21,7 @@
 ### 2.11 - Adding Buttons to Navigation Bars with UIBarButtonItem
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/11_navbarbuttons)
 ### 2.12 - Presenting Multiple View Controllers with UITabBarController
-[Incomplete]()
+[In Prgress](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/12_tabbars)
 ### 2.13 - Displaying Static Text with UILabel
 [Incomplete]()
 ### 2.14 - Accepting User Text Input with UITextField
