@@ -2,6 +2,7 @@
 
 ## Chapter 2 - Implementing Controllers and Views  ##
 
+[Subchapters](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-2---Implementing-Controllers-and-Views)
 
 ## Chapter 3 - Constructing and Using Table Views
 
