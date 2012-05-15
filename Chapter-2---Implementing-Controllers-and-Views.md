@@ -19,7 +19,7 @@
 ### 2.10 - Displaying an Image on a Navigation Bar
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/10_imagenavbar)
 ### 2.11 - Adding Buttons to Navigation Bars with UIBarButtonItem
-[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/11_navbarbuttons)
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/11_navbarbuttons)
 ### 2.12 - Presenting Multiple View Controllers with UITabBarController
 [Incomplete]()
 ### 2.13 - Displaying Static Text with UILabel
