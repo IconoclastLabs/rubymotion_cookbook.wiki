@@ -21,19 +21,19 @@
 ### 2.11 - Adding Buttons to Navigation Bars with UIBarButtonItem
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/11_navbarbuttons)
 ### 2.12 - Presenting Multiple View Controllers with UITabBarController
-[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/12_tabbars)
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/12_tabbars)
 ### 2.13 - Displaying Static Text with UILabel
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/13_statictext)
 ### 2.14 - Accepting User Text Input with UITextField
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/14_textinput)
 ### 2.15 - Displaying Long Lines of Text with UITextView
-[Incomplete]()
+[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/15_textview)
 ### 2.16 - Adding Buttons to the User Interface with UIButton
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/16_buttons)
 ### 2.17 - Displaying Images with UIImageView
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/17_imageview)
 ### 2.18 - Creating Scrollable Content with UIScrollView
-[Incomplete]()
+[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/18_scrollview)
 ### 2.19 - Loading Web Pages with UIWebView
 [Incomplete]()
 ### 2.20 - Presenting Master-Detail Views with UISplitViewController
