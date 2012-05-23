@@ -14,7 +14,7 @@ TBD. Storyboards were recently announced as being supported, so this may be poss
 
 ## Chapter 5 - Concurrency
 
-TBD.
+On Deck.
 
 ## Chapter 6 - Core Location and Maps
 
