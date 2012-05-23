@@ -2,7 +2,7 @@
 
 ## Chapter 2 - Implementing Controllers and Views  ##
 
-Subchapters [In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-2---Implementing-Controllers-and-Views)
+Subchapters [In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-2---Implementing-Controllers-and-Views) but nearing completion!
 
 ## Chapter 3 - Constructing and Using Table Views
 
@@ -10,7 +10,7 @@ Subchapters [In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/
 
 ## Chapter 4 - Storyboards
 
-TBD. This may not be viable as just a 'code port'
+TBD. Storyboards were recently announced as being supported, so this may be possible now.
 
 ## Chapter 5 - Concurrency
 
