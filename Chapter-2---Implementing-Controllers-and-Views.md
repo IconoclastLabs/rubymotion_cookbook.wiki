@@ -35,14 +35,14 @@
 ### 2.18 - Creating Scrollable Content with UIScrollView
 [In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/18_scrollview)
 ### 2.19 - Loading Web Pages with UIWebView
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/19_webview)
 ### 2.20 - Presenting Master-Detail Views with UISplitViewController
-[Incomplete]()
+[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/20_masterdetailsplitview)
 ### 2.21 - Enabling Paging with UIPageViewController
-[Incomplete]()
+[In Progress]()
 ### 2.22 - Displaying Popovers with UIPopoverController
 [Incomplete]()
 ### 2.23 - Displaying Progress with UIProgressView
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/23_progressview)
 ### 2.24 - Listening and Reacting to Keyboard Notifications
 [Incomplete]()
