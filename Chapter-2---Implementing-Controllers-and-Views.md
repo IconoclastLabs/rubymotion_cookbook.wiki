@@ -36,18 +36,26 @@
 ![2.12](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8yOS8xMi8xMi8zMC8zODQvMi4xMi5wbmcGOgZFVA/2.12.png)
 ### 2.13 - Displaying Static Text with UILabel
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/13_statictext)
+![Cookbook 2.13](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8yOS8xMy81NC8wMS8xNzUvMi4xMy5wbmcGOgZFVA/2.13.png)
 ### 2.14 - Accepting User Text Input with UITextField
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/14_textinput)
+![Cookbook 2.14](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8yOS8xMy81NC8wMS8zMzYvMi4xNC5wbmcGOgZFVA/2.14.png)
 ### 2.15 - Displaying Long Lines of Text with UITextView
 [In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/15_textview)
+![Cookbook 2.15](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8yOS8xMy81NC8wMS83OTUvMi4xNS5wbmcGOgZFVA/2.15.png)
 ### 2.16 - Adding Buttons to the User Interface with UIButton
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/16_buttons)
+![Cookbook 2.16](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8yOS8xMy81NC8wMi80MjQvMi4xNi5wbmcGOgZFVA/2.16.png)
 ### 2.17 - Displaying Images with UIImageView
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/17_imageview)
+![Cookbook 2.17](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8yOS8xMy81NC8wMi84NDQvMi4xNy5wbmcGOgZFVA/2.17.png)
 ### 2.18 - Creating Scrollable Content with UIScrollView
 [In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/18_scrollview)
+![Cookbook 2.18.1](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSInMjAxMi8wNS8yOS8xMy81NC8wMy81NTMvMi4xOC4xLnBuZwY6BkVU/2.18.1.png)
+![Cookbook 2.18.2](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSInMjAxMi8wNS8yOS8xMy81NC8wMy83ODYvMi4xOC4yLnBuZwY6BkVU/2.18.2.png)
 ### 2.19 - Loading Web Pages with UIWebView
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/19_webview)
+![Cookbook 2.19](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8yOS8xMy81NC8wMy83OTEvMi4xOS5wbmcGOgZFVA/2.19.png)
 ### 2.20 - Presenting Master-Detail Views with UISplitViewController
 [In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/20_masterdetailsplitview)
 ### 2.21 - Enabling Paging with UIPageViewController
@@ -56,5 +64,6 @@
 [Incomplete]()
 ### 2.23 - Displaying Progress with UIProgressView
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/23_progressview)
+![Cookbook 2.23](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8yOS8xMy81NC8wNC8xOTUvMi4yMy5wbmcGOgZFVA/2.23.png)
 ### 2.24 - Listening and Reacting to Keyboard Notifications
 [Incomplete]()
