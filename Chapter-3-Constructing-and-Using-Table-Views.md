@@ -21,7 +21,9 @@
 ![3.07]
 (http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8zMC8wNC8zMS8yMi8yNzIvMy4wNy5wbmcGOgZFVA/3.07.png)
 ### 3.08 - Enabling Swipe Deletion of Table View Cells
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_3/08_swipedeletion)
+![3.08]
+(http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8zMC8xOC8zOC8yMy8yNzMvMy4wOC5wbmcGOgZFVA/3.08.png)
 ### 3.09 - Constructing Headers and Footers in Table Views
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_3/09_headerfootertableview)
 ![3.09](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8yOS8xNC8zMy8wMy83ODYvMy4wOS5wbmcGOgZFVA/3.09.png)
