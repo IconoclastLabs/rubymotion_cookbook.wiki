@@ -17,7 +17,9 @@
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_3/06_customaccessories)
 ![3.06](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8yOS8xNC8zMy8wMy82ODkvMy4wNi5wbmcGOgZFVA/3.06.png)
 ### 3.07 - Displaying Hierarchical Data in Table Views
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_3/07_hierarchicaltableview)
+![3.07]
+(http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8zMC8wNC8zMS8yMi8yNzIvMy4wNy5wbmcGOgZFVA/3.07.png)
 ### 3.08 - Enabling Swipe Deletion of Table View Cells
 [Incomplete]()
 ### 3.09 - Constructing Headers and Footers in Table Views
