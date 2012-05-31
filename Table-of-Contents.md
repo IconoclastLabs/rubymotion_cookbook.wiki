@@ -58,7 +58,7 @@ TBD.
 
 ## Chapter 16 - Core Motion
 
-Nearly [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chatper-16-Core-Motion)
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chatper-16-Core-Motion)
 
 ## Chapter 17 - iCloud
 
