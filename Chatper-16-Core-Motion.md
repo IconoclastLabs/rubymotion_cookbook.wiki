@@ -11,4 +11,5 @@
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_16/04_detectingshake)
 ![16.04](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSImMjAxMi8wNS8zMS8xNi8wOS8yMi80MjgvMTYuMDQucG5nBjoGRVQ/16.04.png)
 ### 16.05 - Retrieving Gyroscope Data
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_16/05_retrievinggyro)
+![16.05](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSImMjAxMi8wNS8zMS8xNi8wOS8yMi83MDkvMTYuMDIucG5nBjoGRVQ/16.02.png)
