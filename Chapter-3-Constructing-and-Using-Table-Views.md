@@ -28,7 +28,8 @@
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_3/09_headerfootertableview)
 ![3.09](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8yOS8xNC8zMy8wMy83ODYvMy4wOS5wbmcGOgZFVA/3.09.png)
 ### 3.10 - Displaying Context Menus on Table Views Cells
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_3/10_contextmenus)
+![3.10](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8zMS8xNi81My8xOS84NzUvMy4xMC5wbmcGOgZFVA/3.10.png)
 ### 3.11 - Moving Cells and Sections in Table Views
 [Incomplete]() 
 ### 3.12 - Deleting Cells and Sections from Table Views
