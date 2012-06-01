@@ -18,7 +18,7 @@ On Deck.
 
 ## Chapter 6 - Core Location and Maps
 
-TBD.
+Subchapters [In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-6-Core-Location-and-Maps)
 
 ## Chapter 7 - Implementing Gesture Recognizers
 
