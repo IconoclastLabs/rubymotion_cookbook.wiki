@@ -1,0 +1,19 @@
+### 6.01 - Creating a Map View
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_6/01_createmapview)
+![6.01](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNi8wMS8yMC80OS8yMS81OTQvNi4wMS5wbmcGOgZFVA/6.01.png)
+### 6.02 - Handling the Events of a Map View
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_6/02_mapviewevents)
+![6.02](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNi8wMS8yMC80OS8yMS84MjYvNi4wMi5wbmcGOgZFVA/6.02.png)
+### 6.03 - Pinpointing the Location of a Device
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_6/03_pinpointlocation)
+![6.03](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNi8wMS8yMC80OS8yMS83NjYvNi4wMy5wbmcGOgZFVA/6.03.png)
+### 6.04 - Displaying Pins on a Map View
+[Incomplete]()
+### 16.05 - Displaying Pins with Different Colors on a Map View
+[Incomplete]()
+### 16.06 - Displaying Custom Pins on a Map View
+[Incomplete]()
+### 16.07 - Converting Logitude and Latitude to a Meaningful Address
+[Incomplete]()
+### 16.08 - Converting Meaningful Addresses to Longitude and Latitude
+[Incomplete]()
