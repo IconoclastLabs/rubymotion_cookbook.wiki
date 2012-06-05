@@ -8,7 +8,8 @@
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_6/03_pinpointlocation)
 ![6.03](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNi8wMS8yMC80OS8yMS83NjYvNi4wMy5wbmcGOgZFVA/6.03.png)
 ### 6.04 - Displaying Pins on a Map View
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_6/04_displaypins)
+![6.04](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNi8wNS8xNC8wMy81Ni8zMTEvNi4wNC5wbmcGOgZFVA/6.04.png)
 ### 16.05 - Displaying Pins with Different Colors on a Map View
 [Incomplete]()
 ### 16.06 - Displaying Custom Pins on a Map View
