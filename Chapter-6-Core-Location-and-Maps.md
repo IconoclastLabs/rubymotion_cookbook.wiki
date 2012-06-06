@@ -10,11 +10,13 @@
 ### 6.04 - Displaying Pins on a Map View
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_6/04_displaypins)
 ![6.04](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNi8wNS8xNC8wMy81Ni8zMTEvNi4wNC5wbmcGOgZFVA/6.04.png)
-### 16.05 - Displaying Pins with Different Colors on a Map View
+### 6.05 - Displaying Pins with Different Colors on a Map View
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_6/05_coloredpins)
+![6.05]
+(http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNi8wNi8wMS81Ni8xOS84MjMvNi4wNS5wbmcGOgZFVA/6.05.png)
+### 6.06 - Displaying Custom Pins on a Map View
 [Incomplete]()
-### 16.06 - Displaying Custom Pins on a Map View
+### 6.07 - Converting Logitude and Latitude to a Meaningful Address
 [Incomplete]()
-### 16.07 - Converting Logitude and Latitude to a Meaningful Address
-[Incomplete]()
-### 16.08 - Converting Meaningful Addresses to Longitude and Latitude
+### 6.08 - Converting Meaningful Addresses to Longitude and Latitude
 [Incomplete]()
