@@ -23,4 +23,6 @@
 ![6.07]
 (http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNi8wNi8wNC8zMS81Ny8xMTAvNi4wNy5wbmcGOgZFVA/6.07.png)
 ### 6.08 - Converting Meaningful Addresses to Longitude and Latitude
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_6/08_addresslonglat)
+![6.08]
+(http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNi8wNi8xOC8yNS80Ny84MTIvNi4wOC5wbmcGOgZFVA/6.08.png)
