@@ -15,7 +15,9 @@
 ![6.05]
 (http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNi8wNi8wMS81Ni8xOS84MjMvNi4wNS5wbmcGOgZFVA/6.05.png)
 ### 6.06 - Displaying Custom Pins on a Map View
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_6/06_custompins)
+![6.06]
+(http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNi8wNi8wMy8xNi80MC81MDEvNi4wNi5wbmcGOgZFVA/6.06.png)
 ### 6.07 - Converting Logitude and Latitude to a Meaningful Address
 [Incomplete]()
 ### 6.08 - Converting Meaningful Addresses to Longitude and Latitude
