@@ -19,6 +19,8 @@
 ![6.06]
 (http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNi8wNi8wMy8xNi80MC81MDEvNi4wNi5wbmcGOgZFVA/6.06.png)
 ### 6.07 - Converting Logitude and Latitude to a Meaningful Address
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_6/07_longlataddress)
+![6.07]
+(http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNi8wNi8wNC8zMS81Ny8xMTAvNi4wNy5wbmcGOgZFVA/6.07.png)
 ### 6.08 - Converting Meaningful Addresses to Longitude and Latitude
 [Incomplete]()
