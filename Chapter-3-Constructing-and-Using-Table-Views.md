@@ -31,6 +31,5 @@
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_3/10_contextmenus)
 ![3.10](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8zMS8xNi81My8xOS84NzUvMy4xMC5wbmcGOgZFVA/3.10.png)
 ### 3.11 - Moving Cells and Sections in Table Views
-[Incomplete]() 
-### 3.12 - Deleting Cells and Sections from Table Views
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_3/11_movingcells) 
+![3.11](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIkMjAxMi8wNi8wOC8xOS80OS8yOC82MC8zLjExLnBuZwY6BkVU/3.11.png)
