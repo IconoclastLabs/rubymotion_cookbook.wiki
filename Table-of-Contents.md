@@ -6,7 +6,7 @@ Subchapters [In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/
 
 ## Chapter 3 - Constructing and Using Table Views
 
-Subchapters [In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-3-Constructing-and-Using-Table-Views)
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-3-Constructing-and-Using-Table-Views)
 
 ## Chapter 4 - Storyboards
 
