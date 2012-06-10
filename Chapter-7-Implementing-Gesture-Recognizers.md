@@ -18,6 +18,6 @@ _It's not easy to depict this chapter with screenshots, sorry._
 ### 7.5 Detecting Tap Gestures
 [Incomplete]()
 
-### 7.6 Detecting Punch Gestures
+### 7.6 Detecting Pinch Gestures
 
 [Incomplete]()
