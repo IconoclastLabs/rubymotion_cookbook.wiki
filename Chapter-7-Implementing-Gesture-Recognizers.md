@@ -13,7 +13,7 @@ _It's not easy to depict this chapter with screenshots, sorry._
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_7/03_panninganddragging)
 
 ### 7.4 Detecting Long Press Gestures
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_7/04_longpresses)
 
 ### 7.5 Detecting Tap Gestures
 [Incomplete]()
