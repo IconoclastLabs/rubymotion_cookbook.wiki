@@ -5,12 +5,12 @@
 ### 9.03 - Recording Audio
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_9/03_recordingaudio)
 ### 9.04 - Handling Interruptions while Recording Audio
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_9/04_interruptrecording)
 ### 9.05 - Playing Audio Over other Active Sounds
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_9/05_audiooversounds)
 ### 9.06 - Playing Video Files
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_9/06_playingvideo)
 ### 9.07 - Capturing Thumbnails from a Video File
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_9/07_videothumbnails)
 ### 9.08 - Accessing the Music Library
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_9/08_musiclibrary)
