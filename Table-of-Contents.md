@@ -30,7 +30,7 @@ TBD.
 
 ## Chapter 9 - Audio and Video
 
-[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-9---Audio-and-Video)
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-9---Audio-and-Video)
 
 ## Chapter 10 - Address Book
 
