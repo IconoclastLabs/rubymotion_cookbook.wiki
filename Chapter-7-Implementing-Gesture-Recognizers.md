@@ -16,8 +16,8 @@ _It's not easy to depict this chapter with screenshots, sorry._
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_7/04_longpresses)
 
 ### 7.5 Detecting Tap Gestures
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_7/05_detectingtaps)
 
 ### 7.6 Detecting Pinch Gestures
 
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_7/06_detectingpinch)
