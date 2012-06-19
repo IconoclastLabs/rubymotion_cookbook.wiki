@@ -22,7 +22,7 @@ On Deck.
 
 ## Chapter 7 - Implementing Gesture Recognizers
 
-[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-7-Implementing-Gesture-Recognizers)
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-7-Implementing-Gesture-Recognizers)
 
 ## Chapter 8 - Networking, JSON, XML and Twitter
 
