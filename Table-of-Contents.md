@@ -26,7 +26,7 @@ On Deck.
 
 ## Chapter 8 - Networking, JSON, XML and Twitter
 
-TBD.
+[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_8/01_downloadasync)
 
 ## Chapter 9 - Audio and Video
 
