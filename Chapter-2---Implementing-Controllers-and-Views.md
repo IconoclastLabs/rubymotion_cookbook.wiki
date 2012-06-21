@@ -61,9 +61,9 @@
 ### 2.21 - Enabling Paging with UIPageViewController
 [In Progress]()
 ### 2.22 - Displaying Popovers with UIPopoverController
-[Incomplete]()
+[Incomplete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/22_displayingpopovers)
 ### 2.23 - Displaying Progress with UIProgressView
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/23_progressview)
 ![Cookbook 2.23](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8yOS8xMy81NC8wNC8xOTUvMi4yMy5wbmcGOgZFVA/2.23.png)
 ### 2.24 - Listening and Reacting to Keyboard Notifications
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/24_keyboardnotifications)
