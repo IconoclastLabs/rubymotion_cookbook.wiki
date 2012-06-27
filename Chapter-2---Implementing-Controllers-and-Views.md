@@ -61,7 +61,10 @@
 ### 2.21 - Enabling Paging with UIPageViewController
 [In Progress]()
 ### 2.22 - Displaying Popovers with UIPopoverController
-[Incomplete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/22_displayingpopovers)
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/22_displayingpopovers)
+![Cookbook 2.22](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSJSMjAxMi8wNi8yNy8yMS8zNy8xNS84OTIvaU9TX1NpbXVsYXRvcl9TY3JlZW5fc2hvdF9KdW5fMjdfMjAxMl8xMi4zNi41Ml9QTS5wbmcGOgZFVA/iOS%20Simulator%20Screen%20shot%20Jun%2027,%202012%2012.36.52%20PM.png)
+![Cookbook 2.22 ipad]
+(http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSJRMjAxMi8wNi8yNy8yMS8zNy8xNC8yNDMvaU9TX1NpbXVsYXRvcl9TY3JlZW5fc2hvdF9KdW5fMjdfMjAxMl80LjA0LjIzX1BNLnBuZwY6BkVU/iOS%20Simulator%20Screen%20shot%20Jun%2027,%202012%204.04.23%20PM.png)
 ### 2.23 - Displaying Progress with UIProgressView
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/23_progressview)
 ![Cookbook 2.23](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSIlMjAxMi8wNS8yOS8xMy81NC8wNC8xOTUvMi4yMy5wbmcGOgZFVA/2.23.png)
