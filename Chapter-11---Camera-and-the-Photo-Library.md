@@ -1,8 +1,7 @@
 ### 11.01 - Detecting and Probing the Camera
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_11/01_detecting)
 ### 11.02 - Taking Photos with the Camera
-Incomplete
-[Coming Soon]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_11/02_takingphotos)
 ### 11.03 - Taking Videos with the Camera
 Incomplete
 [Coming Soon]()
