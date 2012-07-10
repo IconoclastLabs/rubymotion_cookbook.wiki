@@ -11,6 +11,6 @@ NO CODE
 ### 13.06 - Sorting Data in Core Data
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_13/06_sortdata)
 ### 13.07 - Boosting Data Access in Table Views
-[Incomplete]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_13/07_boostingtables)
 ### 13.08 - Implementing Relationships with Core Data
 [Incomplete]()
