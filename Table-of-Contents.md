@@ -38,7 +38,7 @@ TBD.
 
 ## Chapter 11 - Camera and the Photo Library
 
-TBD.
+[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-11---Camera-and-the-Photo-Library)
 
 ## Chapter 12 - Multitasking
 
