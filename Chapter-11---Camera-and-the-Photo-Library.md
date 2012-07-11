@@ -9,8 +9,7 @@
 ### 11.05 - Storing Videos in the Photos Library
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_11/05_storingvideos)
 ### 11.06 - Retrieving Photos and Videos from the Photo Library
-Incomplete
-[Coming Soon]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_11/06_retrievemedia)
 ### 11.07 - Retrieving Assets from the Assets Library
 Incomplete
 [Coming Soon]()
