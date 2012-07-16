@@ -26,7 +26,7 @@ On Deck.
 
 ## Chapter 8 - Networking, JSON, XML and Twitter
 
-[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-8-Networking,-JSON,-XML-and-Twitter)
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-8-Networking,-JSON,-XML-and-Twitter)
 
 ## Chapter 9 - Audio and Video
 
