@@ -1,12 +1,11 @@
 ### 15.01 - Enumerating and Loading
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/01_fonts)
 ### 15.02 - Drawing Text
-[Pending](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/02_drawtext)
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/02_drawtext)
 ### 15.03 - Constructing, Setting, and Using Colors
-[Pending](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/03_colors)
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/03_colors)
 ### 15.04 - Drawing Images
-Incomplete
-[Pending]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/04_images)
 ### 15.05 - Drawing Lines
 Incomplete
 [Pending]()
