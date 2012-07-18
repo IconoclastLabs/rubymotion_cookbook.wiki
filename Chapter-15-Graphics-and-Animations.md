@@ -1,0 +1,42 @@
+### 15.01 - Enumerating and Loading
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/01_fonts)
+### 15.02 - Drawing Text
+[Pending](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/02_drawtext)
+### 15.03 - Constructing, Setting, and Using Colors
+[Pending](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/03_colors)
+### 15.04 - Drawing Images
+Incomplete
+[Pending]()
+### 15.05 - Drawing Lines
+Incomplete
+[Pending]()
+### 15.06 - Constructing Paths
+Incomplete
+[Pending]()
+### 15.07 - Drawing Rectangles
+Incomplete
+[Pending]()
+### 15.08 - Adding Shadows to Shapes
+Incomplete
+[Pending]()
+### 15.09 - Drawing Gradients
+Incomplete
+[Pending]()
+### 15.10 - Displacing Shapes Drawn on Graphic Contexts
+Incomplete
+[Pending]()
+### 15.11 - Scaling Shapes Drawn on Graphic Contexts
+Incomplete
+[Pending]()
+### 15.12 - Rotating Shapes Drawn on Graphic Contexts
+Incomplete
+[Pending]()
+### 15.13 - Animating and Moving
+Incomplete
+[Pending]()
+### 15.14 - Animating and Scaling
+Incomplete
+[Pending]()
+### 15.15 - Animating and Rotating
+Incomplete
+[Pending]()
