@@ -7,8 +7,7 @@
 ### 15.04 - Drawing Images
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/04_images)
 ### 15.05 - Drawing Lines
-Incomplete
-[Pending]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/05_lines)
 ### 15.06 - Constructing Paths
 Incomplete
 [Pending]()
