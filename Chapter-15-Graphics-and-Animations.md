@@ -13,8 +13,7 @@
 ### 15.07 - Drawing Rectangles
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/07_rectangles)
 ### 15.08 - Adding Shadows to Shapes
-Incomplete
-[Pending]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/08_shadows)
 ### 15.09 - Drawing Gradients
 Incomplete
 [Pending]()
