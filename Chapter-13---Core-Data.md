@@ -14,4 +14,5 @@ NO CODE
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_13/07_boostingtables)
 ### 13.08 - Implementing Relationships with Core Data
 NOT EXACTLY LIKE THE BOOK'S EXAMPLE:  It's using a snapshot of caramdache's games project, which is an amazing embodiment of all the features of coredata written in rubymotion.  Perfect for the spirit of this section and entire chapter.
+
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_13/08_relationships)
