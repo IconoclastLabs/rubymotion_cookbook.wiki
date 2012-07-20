@@ -9,8 +9,7 @@
 ### 15.05 - Drawing Lines
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/05_lines)
 ### 15.06 - Constructing Paths
-Incomplete
-[Pending]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/06_paths)
 ### 15.07 - Drawing Rectangles
 Incomplete
 [Pending]()
