@@ -46,7 +46,7 @@ TBD.
 
 ## Chapter 13 - Core Data
 
-[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-13---Core-Data)
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-13---Core-Data)
 
 ## Chapter 14 - Dates, Calendars and Events
 
