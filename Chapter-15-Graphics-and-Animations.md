@@ -11,8 +11,7 @@
 ### 15.06 - Constructing Paths
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/06_paths)
 ### 15.07 - Drawing Rectangles
-Incomplete
-[Pending]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/07_rectangles)
 ### 15.08 - Adding Shadows to Shapes
 Incomplete
 [Pending]()
