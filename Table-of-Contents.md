@@ -50,7 +50,7 @@ TBD.
 
 ## Chapter 14 - Dates, Calendars and Events
 
-TBD.
+[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_14)
 
 ## Chapter 15 - Graphics and Animation
 
