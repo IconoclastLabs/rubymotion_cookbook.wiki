@@ -17,8 +17,7 @@
 ### 15.09 - Drawing Gradients
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/09_gradients)
 ### 15.10 - Displacing Shapes Drawn on Graphic Contexts
-Incomplete
-[Pending]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/10_displace)
 ### 15.11 - Scaling Shapes Drawn on Graphic Contexts
 Incomplete
 [Pending]()
