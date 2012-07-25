@@ -19,11 +19,9 @@
 ### 15.10 - Displacing Shapes Drawn on Graphic Contexts
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/10_displace)
 ### 15.11 - Scaling Shapes Drawn on Graphic Contexts
-Incomplete
-[Pending]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/11_scale)
 ### 15.12 - Rotating Shapes Drawn on Graphic Contexts
-Incomplete
-[Pending]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/12_rotate)
 ### 15.13 - Animating and Moving
 Incomplete
 [Pending]()
