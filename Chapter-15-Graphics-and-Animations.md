@@ -23,11 +23,8 @@
 ### 15.12 - Rotating Shapes Drawn on Graphic Contexts
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/12_rotate)
 ### 15.13 - Animating and Moving
-Incomplete
-[Pending]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/13_animate_moving)
 ### 15.14 - Animating and Scaling
-Incomplete
-[Pending]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/14_animate_scale)
 ### 15.15 - Animating and Rotating
-Incomplete
-[Pending]()
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_15/15_animate_rotation)
