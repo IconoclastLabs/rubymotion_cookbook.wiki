@@ -54,7 +54,7 @@ TBD.
 
 ## Chapter 15 - Graphics and Animation
 
-[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-15-Graphics-and-Animations)
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-15-Graphics-and-Animations)
 
 ## Chapter 16 - Core Motion
 
