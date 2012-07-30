@@ -34,7 +34,7 @@ On Deck.
 
 ## Chapter 10 - Address Book
 
-TBD.
+[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-10-Address-Book)
 
 ## Chapter 11 - Camera and the Photo Library
 
