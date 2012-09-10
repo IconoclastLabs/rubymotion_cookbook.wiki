@@ -38,7 +38,7 @@ On Deck.
 
 ## Chapter 11 - Camera and the Photo Library
 
-[In Progress](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-11---Camera-and-the-Photo-Library)
+[Completed](https://github.com/IconoclastLabs/rubymotion_cookbook/wiki/Chapter-11---Camera-and-the-Photo-Library)
 
 ## Chapter 12 - Multitasking
 
