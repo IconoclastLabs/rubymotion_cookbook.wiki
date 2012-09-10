@@ -11,8 +11,8 @@
 ### 11.06 - Retrieving Photos and Videos from the Photo Library
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_11/06_retrievemedia)
 ### 11.07 - Retrieving Assets from the Assets Library
-Incomplete
-[Coming Soon]()
+Complete
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_11/07_retrieveassets)
 ### 11.08 - Editing Videos on an iOS Device
-Incomplete
-[Coming Soon]()
+Complete
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_11/08_editvideos)
