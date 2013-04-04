@@ -7,7 +7,7 @@ _It's not easy to depict this chapter with screenshots, sorry._
 
 ### 7.2 Detecting Rotation Gestures
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_7/02_rotationgestures)
-![7.2](http://iconoclastlabs.com/system/images/BAhbBlsHOgZmSSInMjAxMi8wNi8xMC8wMC81Ni8xMi82Nzkvcm90YXRlLnBuZwY6BkVU/rotate.png)
+![7.2](http://iconoclastweb.s3.amazonaws.com/2012/06/10/00/56/12/679/rotate.png)
 
 ### 7.3 Detecting Panning and Dragging
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_7/03_panninganddragging)
