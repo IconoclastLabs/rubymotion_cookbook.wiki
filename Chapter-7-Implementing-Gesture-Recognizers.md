@@ -3,7 +3,7 @@ _It's not easy to depict this chapter with screenshots, sorry._
 
 
 ### 7.1 Detecting Swipe Gestures
-[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_7/01_rotationgestures)
+[Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_7/01_swipegestures)
 
 ### 7.2 Detecting Rotation Gestures
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_7/02_rotationgestures)
