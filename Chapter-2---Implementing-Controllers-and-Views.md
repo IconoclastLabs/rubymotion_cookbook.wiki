@@ -4,7 +4,8 @@
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/01_displayingalerts)
 
 ### 2.02 - Creating and Using Switches with UISwitch
-[[ https://raw.githubusercontent.com/IconoclastLabs/rubymotion_cookbook/master/ch_2/02_usingswitches/screen_shot.png
+[[ 
+https://raw.githubusercontent.com/IconoclastLabs/rubymotion_cookbook/master/ch_2/02_usingswitches/screen_shot.png
 | height = 700px ]]
 
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/02_usingswitches)
