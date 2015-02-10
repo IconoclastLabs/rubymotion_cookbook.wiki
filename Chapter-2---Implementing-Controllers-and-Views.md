@@ -4,8 +4,11 @@
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/01_displayingalerts)
 
 ### 2.02 - Creating and Using Switches with UISwitch
+[[ https://github.com/IconoclastLabs/rubymotion_cookbook/blob/master/ch_2/02_usingswitches/screen_shot.png
+ | height = 700px ]]
+
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/02_usingswitches)
-![2.02](http://iconoclastweb.s3.amazonaws.com/2012/05/29/12/12/28/59/2.02.png)
+
 ### 2.03 - Picking Values with UIPickerView
 [Complete](https://github.com/IconoclastLabs/rubymotion_cookbook/tree/master/ch_2/03_pickingvalues) 
 ![2.03](http://iconoclastweb.s3.amazonaws.com/2012/05/29/12/12/28/289/2.03.png)
